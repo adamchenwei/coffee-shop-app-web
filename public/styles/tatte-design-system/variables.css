@@ -1,0 +1,176 @@
+/**
+ * Tatte Bakery Design System - CSS Variables
+ * Portable style system inspired by tattebakery.com
+ * 
+ * Usage in Next.js:
+ * Import this file in your globals.css or _app.tsx
+ */
+
+:root {
+  /* ========================================
+     COLOR PALETTE
+     ======================================== */
+  
+  /* Primary Colors */
+  --color-primary: #1a2e33;
+  --color-primary-light: #edf7f7;
+  --color-primary-hover: #3c6b76;
+  
+  /* Secondary Colors (Accent) */
+  --color-secondary: #b1ff0a;
+  --color-secondary-light: #efffd6;
+  
+  /* Neutral Colors */
+  --color-neutral: #b3b3b3;
+  --color-neutral-25: #fbfaf9;
+  --color-neutral-50: #f4f3f0;
+  --color-neutral-100: #ebebeb;
+  --color-neutral-200: #d6d6d6;
+  --color-neutral-300: #ccc;
+  --color-neutral-400: #999;
+  --color-neutral-500: #666;
+  --color-neutral-600: #404040;
+  
+  /* Base Colors */
+  --color-black: #171717;
+  --color-white: #ffffff;
+  --color-beige: #e9e4db;
+  
+  /* Semantic Colors */
+  --color-error: #dc362e;
+  --color-success: #22c55e;
+  --color-warning: #f59e0b;
+  --color-info: #3b82f6;
+  
+  /* ========================================
+     TYPOGRAPHY
+     ======================================== */
+  
+  /* Font Families */
+  --font-sans: 'MrEavesXLSanOT', 'Inter', system-ui, -apple-system, sans-serif;
+  --font-serif: 'AGaramondPro', 'T1Garamond', Georgia, 'Times New Roman', serif;
+  --font-icons: 'Big Colony Icons';
+  
+  /* Font Sizes */
+  --text-xs: 12px;
+  --text-sm: 14px;
+  --text-base: 16px;
+  --text-lg: 18px;
+  --text-xl: 20px;
+  --text-2xl: 26px;
+  --text-3xl: 32px;
+  --text-4xl: 48px;
+  --text-5xl: 64px;
+  --text-6xl: 90px;
+  
+  /* Font Weights */
+  --font-thin: 100;
+  --font-light: 300;
+  --font-normal: 400;
+  --font-medium: 500;
+  --font-bold: 700;
+  --font-heavy: 800;
+  --font-ultra: 900;
+  
+  /* Line Heights */
+  --leading-none: 100%;
+  --leading-tight: 120%;
+  --leading-normal: 130%;
+  
+  /* Letter Spacing */
+  --tracking-tighter: -1.8px;
+  --tracking-tight: -0.96px;
+  --tracking-normal: 0;
+  --tracking-wide: 0.4px;
+  --tracking-wider: 0.96px;
+  --tracking-widest: 1.44px;
+  
+  /* ========================================
+     SPACING
+     ======================================== */
+  
+  --space-0: 0;
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-16: 64px;
+  --space-20: 80px;
+  --space-24: 96px;
+  --space-30: 120px;
+  
+  /* ========================================
+     BORDERS & RADIUS
+     ======================================== */
+  
+  --radius-none: 0;
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 16px;
+  --radius-xl: 32px;
+  --radius-full: 9999px;
+  
+  --border-width: 1px;
+  --border-width-2: 2px;
+  --border-width-3: 3px;
+  
+  /* ========================================
+     SHADOWS
+     ======================================== */
+  
+  --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+  --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+  --shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+  
+  /* ========================================
+     TRANSITIONS
+     ======================================== */
+  
+  --transition-fast: 0.15s ease;
+  --transition-base: 0.2s linear;
+  --transition-slow: 0.3s ease;
+  
+  /* ========================================
+     Z-INDEX
+     ======================================== */
+  
+  --z-base: 1;
+  --z-dropdown: 10;
+  --z-sticky: 100;
+  --z-modal: 1000;
+  --z-toast: 9999;
+  
+  /* ========================================
+     BREAKPOINTS (for reference)
+     ======================================== */
+  
+  --breakpoint-sm: 600px;
+  --breakpoint-md: 900px;
+  --breakpoint-lg: 1200px;
+  --breakpoint-xl: 1440px;
+  
+  /* ========================================
+     ANIMATION DURATIONS
+     ======================================== */
+  
+  --animate-duration: 1s;
+  --animate-delay: 1s;
+  --animate-repeat: 1;
+}
+
+/* Dark mode support (optional) - uncomment and customize as needed */
+/* 
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-primary: #2a4e55;
+    --color-black: #ffffff;
+    --color-white: #171717;
+  }
+}
+*/

@@ -1,0 +1,401 @@
+/**
+ * Tatte Bakery Design System - Base Styles
+ * CSS reset and foundational styles inspired by tattebakery.com
+ */
+
+/* ========================================
+   CSS RESET
+   ======================================== */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  transition: var(--transition-base);
+}
+
+a,
+abbr,
+acronym,
+address,
+applet,
+article,
+aside,
+audio,
+b,
+big,
+blockquote,
+body,
+canvas,
+caption,
+center,
+cite,
+code,
+dd,
+del,
+details,
+dfn,
+div,
+dl,
+dt,
+em,
+embed,
+fieldset,
+figcaption,
+figure,
+footer,
+form,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+header,
+hgroup,
+html,
+i,
+iframe,
+img,
+ins,
+kbd,
+label,
+legend,
+li,
+mark,
+menu,
+nav,
+object,
+ol,
+output,
+p,
+pre,
+q,
+ruby,
+s,
+samp,
+section,
+small,
+span,
+strike,
+strong,
+sub,
+summary,
+sup,
+table,
+tbody,
+td,
+tfoot,
+th,
+thead,
+time,
+tr,
+tt,
+u,
+ul,
+var,
+video {
+  border: 0;
+  font-size: 100%;
+  font: inherit;
+  margin: 0;
+  padding: 0;
+  vertical-align: baseline;
+}
+
+article,
+aside,
+details,
+figcaption,
+figure,
+footer,
+header,
+hgroup,
+menu,
+nav,
+section {
+  display: block;
+}
+
+body {
+  line-height: 1;
+  font-family: var(--font-sans);
+  color: var(--color-black);
+  background-color: var(--color-white);
+}
+
+html,
+body {
+  margin: 0;
+}
+
+ol,
+ul {
+  list-style: none;
+}
+
+blockquote,
+q {
+  quotes: none;
+}
+
+blockquote::before,
+blockquote::after,
+q::before,
+q::after {
+  content: '';
+  content: none;
+}
+
+table {
+  border-collapse: collapse;
+  border-spacing: 0;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* ========================================
+   PAGE BACKGROUNDS
+   ======================================== */
+
+.page-primary {
+  background-color: var(--color-primary);
+}
+
+.page-primary-light {
+  background-color: var(--color-primary-light);
+}
+
+.page-secondary {
+  background-color: var(--color-secondary);
+}
+
+.page-secondary-light {
+  background-color: var(--color-secondary-light);
+}
+
+.page-neutral {
+  background-color: var(--color-neutral);
+}
+
+.page-black {
+  background-color: var(--color-black);
+}
+
+.page-white {
+  background-color: var(--color-white);
+}
+
+/* ========================================
+   SECTION BACKGROUNDS
+   ======================================== */
+
+.section {
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.section-primary {
+  background-color: var(--color-primary);
+}
+
+.section-primary div,
+.section-primary h1,
+.section-primary h2,
+.section-primary h3,
+.section-primary h4,
+.section-primary h5,
+.section-primary h6,
+.section-primary p {
+  color: var(--color-white);
+}
+
+.section-primary-light {
+  background-color: var(--color-primary-light);
+}
+
+.section-secondary {
+  background-color: var(--color-secondary);
+}
+
+.section-secondary-light {
+  background-color: var(--color-secondary-light);
+}
+
+.section-neutral {
+  background-color: var(--color-neutral);
+}
+
+.section-neutral-25 {
+  background-color: var(--color-neutral-25);
+}
+
+.section-neutral-50 {
+  background-color: var(--color-neutral-50);
+}
+
+.section-black {
+  background-color: var(--color-black);
+}
+
+.section-black div,
+.section-black h1,
+.section-black h2,
+.section-black h3,
+.section-black h4,
+.section-black h5,
+.section-black h6,
+.section-black p {
+  color: var(--color-white);
+}
+
+.section-white {
+  background-color: var(--color-white);
+}
+
+.section-beige {
+  background-color: var(--color-beige);
+}
+
+/* ========================================
+   CONTAINER
+   ======================================== */
+
+.container {
+  width: 100%;
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 0 var(--space-4);
+}
+
+@media (min-width: 600px) {
+  .container {
+    padding: 0 var(--space-6);
+  }
+}
+
+@media (min-width: 900px) {
+  .container {
+    padding: 0 var(--space-8);
+  }
+}
+
+/* ========================================
+   UTILITY CLASSES
+   ======================================== */
+
+.clickable {
+  cursor: pointer;
+}
+
+.sr-only {
+  clip: rect(0, 0, 0, 0);
+  border-width: 0;
+  height: 1px;
+  margin: -1px;
+  overflow: hidden;
+  padding: 0;
+  position: absolute;
+  white-space: nowrap;
+  width: 1px;
+}
+
+/* Text Colors */
+.text-primary {
+  color: var(--color-primary);
+}
+
+.text-secondary {
+  color: var(--color-secondary);
+}
+
+.text-black {
+  color: var(--color-black);
+}
+
+.text-white {
+  color: var(--color-white);
+}
+
+.text-error {
+  color: var(--color-error);
+}
+
+/* Background Colors */
+.bg-primary {
+  background-color: var(--color-primary);
+}
+
+.bg-secondary {
+  background-color: var(--color-secondary);
+}
+
+.bg-white {
+  background-color: var(--color-white);
+}
+
+.bg-black {
+  background-color: var(--color-black);
+}
+
+/* Text Alignment */
+.text-left {
+  text-align: left;
+}
+
+.text-center {
+  text-align: center;
+}
+
+.text-right {
+  text-align: right;
+}
+
+/* Display */
+.flex {
+  display: flex;
+}
+
+.flex-col {
+  flex-direction: column;
+}
+
+.items-center {
+  align-items: center;
+}
+
+.justify-center {
+  justify-content: center;
+}
+
+.justify-between {
+  justify-content: space-between;
+}
+
+.gap-1 {
+  gap: var(--space-1);
+}
+
+.gap-2 {
+  gap: var(--space-2);
+}
+
+.gap-3 {
+  gap: var(--space-3);
+}
+
+.gap-4 {
+  gap: var(--space-4);
+}
+
+.gap-6 {
+  gap: var(--space-6);
+}
+
+.gap-8 {
+  gap: var(--space-8);
+}

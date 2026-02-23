@@ -1,0 +1,552 @@
+{
+  "entities": [
+    {
+      "id": "agent-guide-root",
+      "name": "_agent-guide",
+      "type": "folder",
+      "isRoot": true,
+      "position": {
+        "x": 300,
+        "y": 50
+      },
+      "fields": [
+        {
+          "name": "start.md",
+          "type": "entry-point",
+          "description": "Entry point that redirects to start-loop.md"
+        },
+        {
+          "name": "sync.md",
+          "type": "utility",
+          "description": "Sync guide updates with older versions"
+        },
+        {
+          "name": "README.md",
+          "type": "documentation",
+          "description": "Getting started documentation"
+        },
+        {
+          "name": "MANDATORY-AFTER-PUSH.md",
+          "type": "workflow",
+          "description": "Required steps after every git push"
+        }
+      ]
+    },
+    {
+      "id": "agent-iterations-loop-guide",
+      "name": "agent-iterations-loop-guide",
+      "type": "folder",
+      "parentId": "agent-guide-root",
+      "position": {
+        "x": 300,
+        "y": 220
+      },
+      "fields": [
+        {
+          "name": "start-loop.md",
+          "type": "core-workflow",
+          "description": "Main agent iteration loop - the core workflow engine"
+        }
+      ]
+    },
+    {
+      "id": "app-definations",
+      "name": "app-definations",
+      "type": "folder",
+      "parentId": "agent-guide-root",
+      "position": {
+        "x": 580,
+        "y": 360
+      },
+      "fields": []
+    },
+    {
+      "id": "tools-context-options",
+      "name": "tools-context-options",
+      "type": "folder",
+      "parentId": "app-definations",
+      "position": {
+        "x": 580,
+        "y": 530
+      },
+      "fields": [
+        {
+          "name": "web-nextjs.md",
+          "type": "tooling-context",
+          "description": "Next.js tech stack configuration"
+        },
+        {
+          "name": "react-native-expo-v1.md",
+          "type": "tooling-context",
+          "description": "React Native Expo configuration"
+        },
+        {
+          "name": "android-native-v1.md",
+          "type": "tooling-context",
+          "description": "Android Native configuration"
+        },
+        {
+          "name": "nodejs-daemon-service-v1.md",
+          "type": "tooling-context",
+          "description": "Node.js daemon service configuration"
+        },
+        {
+          "name": "openclaw-local-agent-v1.md",
+          "type": "tooling-context",
+          "description": "OpenClaw local agent configuration"
+        },
+        {
+          "name": "web-3d-game-v1.md",
+          "type": "tooling-context",
+          "description": "Web 3D game configuration"
+        }
+      ]
+    },
+    {
+      "id": "auth-options",
+      "name": "auth-options",
+      "type": "folder",
+      "parentId": "tools-context-options",
+      "position": {
+        "x": 580,
+        "y": 780
+      },
+      "fields": [
+        {
+          "name": "sqlite.md",
+          "type": "auth-config",
+          "description": "SQLite authentication setup"
+        },
+        {
+          "name": "supabase-with-clerkio.md",
+          "type": "auth-config",
+          "description": "Supabase with Clerk.io authentication"
+        }
+      ]
+    },
+    {
+      "id": "web-nextjs-details",
+      "name": "web-nextjs-details.md",
+      "type": "folder",
+      "parentId": "tools-context-options",
+      "position": {
+        "x": 850,
+        "y": 780
+      },
+      "fields": [
+        {
+          "name": "user-creation-without-webhooks.md",
+          "type": "detail-doc",
+          "description": "User creation without webhooks guide"
+        }
+      ]
+    },
+    {
+      "id": "app-specific-context",
+      "name": "app-specific-context",
+      "type": "folder",
+      "parentId": "agent-guide-root",
+      "position": {
+        "x": 300,
+        "y": 700
+      },
+      "fields": [
+        {
+          "name": "app-building-blueprint.md",
+          "type": "state",
+          "description": "Current app architecture and feature specifications"
+        },
+        {
+          "name": "app-building-tasks.md",
+          "type": "state",
+          "description": "Task list for current development cycle"
+        },
+        {
+          "name": "app-current-task-note.md",
+          "type": "state",
+          "description": "Notes on current task being worked on"
+        },
+        {
+          "name": "app-current-user-todos.md",
+          "type": "state",
+          "description": "Pending questions/clarifications for user"
+        }
+      ]
+    },
+    {
+      "id": "app-user-input",
+      "name": "app-user-input",
+      "type": "folder",
+      "parentId": "agent-guide-root",
+      "position": {
+        "x": 300,
+        "y": 360
+      },
+      "fields": [
+        {
+          "name": "current-user-input.md",
+          "type": "input",
+          "description": "Current user request/input for the agent"
+        }
+      ]
+    },
+    {
+      "id": "app-user-input-context",
+      "name": "context",
+      "type": "folder",
+      "parentId": "app-user-input",
+      "position": {
+        "x": 20,
+        "y": 360
+      },
+      "fields": [
+        {
+          "name": "app-definations-tool-context-selected.md",
+          "type": "config",
+          "description": "Selected tooling context reference"
+        },
+        {
+          "name": "app-user-accounts-and-keys.md",
+          "type": "secrets",
+          "description": "API keys and account credentials"
+        },
+        {
+          "name": ".env.example",
+          "type": "config",
+          "description": "Environment variables template"
+        }
+      ]
+    },
+    {
+      "id": "current-user-assets",
+      "name": "current-user-assets",
+      "type": "folder",
+      "parentId": "app-user-input",
+      "position": {
+        "x": 20,
+        "y": 530
+      },
+      "fields": []
+    },
+    {
+      "id": "history",
+      "name": "history",
+      "type": "folder",
+      "parentId": "app-user-input",
+      "position": {
+        "x": 20,
+        "y": 700
+      },
+      "fields": []
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel-1",
+      "from": "agent-guide-root",
+      "fromField": "start.md",
+      "to": "agent-iterations-loop-guide",
+      "toField": "start-loop.md",
+      "type": "redirects-to",
+      "label": "1. Entry Point",
+      "description": "start.md redirects to start-loop.md as the agent cycle initiation"
+    },
+    {
+      "id": "rel-2",
+      "from": "agent-iterations-loop-guide",
+      "fromField": "start-loop.md",
+      "to": "app-user-input",
+      "toField": "current-user-input.md",
+      "type": "reads",
+      "label": "2. Check Input",
+      "description": "start-loop.md reads current-user-input.md to check for user requests"
+    },
+    {
+      "id": "rel-3",
+      "from": "agent-iterations-loop-guide",
+      "fromField": "start-loop.md",
+      "to": "app-user-input-context",
+      "toField": "app-definations-tool-context-selected.md",
+      "type": "reads",
+      "label": "3. Load Tooling",
+      "description": "Reads selected tooling context configuration"
+    },
+    {
+      "id": "rel-4",
+      "from": "app-user-input-context",
+      "fromField": "app-definations-tool-context-selected.md",
+      "to": "app-definations",
+      "toField": null,
+      "type": "references",
+      "label": "4. Tool Definitions",
+      "description": "References app-definations folder for tooling options"
+    },
+    {
+      "id": "rel-4b",
+      "from": "app-definations",
+      "fromField": null,
+      "to": "tools-context-options",
+      "toField": "web-nextjs.md",
+      "type": "contains",
+      "label": "4b. Select Stack",
+      "description": "Contains tools-context-options with specific tech stack configs"
+    },
+    {
+      "id": "rel-5",
+      "from": "tools-context-options",
+      "fromField": "web-nextjs.md",
+      "to": "auth-options",
+      "toField": null,
+      "type": "references",
+      "label": "5. Auth Setup",
+      "description": "Tooling context references auth options for database/auth setup"
+    },
+    {
+      "id": "rel-6",
+      "from": "agent-iterations-loop-guide",
+      "fromField": "start-loop.md",
+      "to": "app-specific-context",
+      "toField": "app-building-blueprint.md",
+      "type": "writes",
+      "label": "6. Update Blueprint",
+      "description": "Updates blueprint with understood requirements"
+    },
+    {
+      "id": "rel-7",
+      "from": "agent-iterations-loop-guide",
+      "fromField": "start-loop.md",
+      "to": "app-specific-context",
+      "toField": "app-building-tasks.md",
+      "type": "writes",
+      "label": "7. Generate Tasks",
+      "description": "Breaks down blueprint into executable tasks"
+    },
+    {
+      "id": "rel-8",
+      "from": "agent-iterations-loop-guide",
+      "fromField": "start-loop.md",
+      "to": "app-specific-context",
+      "toField": "app-current-task-note.md",
+      "type": "writes",
+      "label": "8. Task Notes",
+      "description": "Logs errors and debugging notes during execution"
+    },
+    {
+      "id": "rel-9",
+      "from": "agent-iterations-loop-guide",
+      "fromField": "start-loop.md",
+      "to": "app-specific-context",
+      "toField": "app-current-user-todos.md",
+      "type": "writes",
+      "label": "9. Request Clarification",
+      "description": "Writes clarifying questions when input is unclear"
+    },
+    {
+      "id": "rel-10",
+      "from": "agent-iterations-loop-guide",
+      "fromField": "start-loop.md",
+      "to": "agent-guide-root",
+      "toField": "MANDATORY-AFTER-PUSH.md",
+      "type": "triggers",
+      "label": "10. After Push",
+      "description": "After git push, triggers mandatory archiving workflow"
+    },
+    {
+      "id": "rel-11",
+      "from": "agent-guide-root",
+      "fromField": "MANDATORY-AFTER-PUSH.md",
+      "to": "history",
+      "toField": null,
+      "type": "archives-to",
+      "label": "11. Archive",
+      "description": "Archives current-user-input.md to history with timestamp"
+    },
+    {
+      "id": "rel-12",
+      "from": "agent-guide-root",
+      "fromField": "MANDATORY-AFTER-PUSH.md",
+      "to": "app-user-input",
+      "toField": "current-user-input.md",
+      "type": "clears",
+      "label": "12. Clear Input",
+      "description": "Clears current-user-input.md after archiving"
+    },
+    {
+      "id": "rel-13",
+      "from": "agent-guide-root",
+      "fromField": "MANDATORY-AFTER-PUSH.md",
+      "to": "current-user-assets",
+      "toField": null,
+      "type": "clears",
+      "label": "13. Clear Assets",
+      "description": "Clears current-user-assets after archiving"
+    },
+    {
+      "id": "rel-14",
+      "from": "agent-iterations-loop-guide",
+      "fromField": "start-loop.md",
+      "to": "app-user-input-context",
+      "toField": "app-user-accounts-and-keys.md",
+      "type": "reads",
+      "label": "14. Load Secrets",
+      "description": "Reads API keys and credentials when needed"
+    },
+    {
+      "id": "rel-15",
+      "from": "agent-guide-root",
+      "fromField": "sync.md",
+      "to": "agent-guide-root",
+      "toField": null,
+      "type": "updates",
+      "label": "Sync Updates",
+      "description": "Syncs agent guide with latest version from source repo"
+    }
+  ],
+  "flowSequence": [
+    {
+      "step": 1,
+      "action": "User types 's' or runs start.md",
+      "entity": "agent-guide-root",
+      "field": "start.md"
+    },
+    {
+      "step": 2,
+      "action": "Redirects to main loop",
+      "entity": "agent-iterations-loop-guide",
+      "field": "start-loop.md"
+    },
+    {
+      "step": 3,
+      "action": "Check for archive needs",
+      "entity": "app-user-input",
+      "field": "current-user-input.md"
+    },
+    {
+      "step": 4,
+      "action": "Read user input",
+      "entity": "app-user-input",
+      "field": "current-user-input.md"
+    },
+    {
+      "step": 5,
+      "action": "Load tooling context",
+      "entity": "app-user-input-context",
+      "field": "app-definations-tool-context-selected.md"
+    },
+    {
+      "step": 6,
+      "action": "Apply tech stack rules",
+      "entity": "tools-context-options",
+      "field": "web-nextjs.md"
+    },
+    {
+      "step": 7,
+      "action": "Update blueprint",
+      "entity": "app-specific-context",
+      "field": "app-building-blueprint.md"
+    },
+    {
+      "step": 8,
+      "action": "Generate tasks",
+      "entity": "app-specific-context",
+      "field": "app-building-tasks.md"
+    },
+    {
+      "step": 9,
+      "action": "Execute tasks sequentially",
+      "entity": "app-specific-context",
+      "field": "app-building-tasks.md"
+    },
+    {
+      "step": 10,
+      "action": "After push - archive",
+      "entity": "agent-guide-root",
+      "field": "MANDATORY-AFTER-PUSH.md"
+    },
+    {
+      "step": 11,
+      "action": "Archive to history",
+      "entity": "history",
+      "field": null
+    },
+    {
+      "step": 12,
+      "action": "Clear current input",
+      "entity": "app-user-input",
+      "field": "current-user-input.md"
+    },
+    {
+      "step": 13,
+      "action": "Wait for next input",
+      "entity": "app-user-input",
+      "field": "current-user-input.md"
+    }
+  ],
+  "visualLayout": {
+    "viewport": {
+      "x": 0,
+      "y": 0,
+      "zoom": 0.7
+    },
+    "nodePositions": {},
+    "edgeStyles": {},
+    "settings": {
+      "showMiniMap": true,
+      "showControls": true,
+      "snapToGrid": false,
+      "gridSize": 20,
+      "animatedEdges": true
+    },
+    "defaultPositions": {
+      "agent-guide-root": {
+        "x": 300,
+        "y": 50
+      },
+      "agent-iterations-loop-guide": {
+        "x": 300,
+        "y": 220
+      },
+      "app-user-input": {
+        "x": 300,
+        "y": 360
+      },
+      "app-user-input-context": {
+        "x": 20,
+        "y": 360
+      },
+      "app-definations": {
+        "x": 580,
+        "y": 360
+      },
+      "current-user-assets": {
+        "x": 20,
+        "y": 530
+      },
+      "tools-context-options": {
+        "x": 580,
+        "y": 530
+      },
+      "app-specific-context": {
+        "x": 300,
+        "y": 700
+      },
+      "history": {
+        "x": 20,
+        "y": 700
+      },
+      "auth-options": {
+        "x": 580,
+        "y": 780
+      },
+      "web-nextjs-details": {
+        "x": 850,
+        "y": 780
+      }
+    }
+  },
+  "metadata": {
+    "version": "1.0.0",
+    "createdAt": "2026-02-22T16:13:00Z",
+    "description": "Entity relationship diagram for _agent-guide AI workflow system"
+  }
+}
